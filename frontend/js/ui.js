@@ -1,0 +1,1 @@
+window.UI={toast:(m)=>alert(m)};
